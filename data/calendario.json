@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:59:50.822Z",
+  "updatedAt": "2026-11-30T18:02:05.954Z",
   "events": {
     "2026-09-18": [
       {
@@ -1002,12 +1002,22 @@
       {
         "id": "78936b15-1e5d-418d-9cb3-fdfd8e58c071",
         "school": "Faith and hope",
-        "time": "",
+        "time": "9 am",
         "contact": "",
         "photographer": "",
         "place": "",
         "notes": "",
         "status": "Confirmado"
+      },
+      {
+        "id": "3983e0f8-3df9-4aa3-abd6-d73483bad89a",
+        "school": "Kinder Manuela H",
+        "time": "1:30 pm",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Pendiente"
       }
     ],
     "2026-12-05": [
