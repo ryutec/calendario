@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T16:17:39.491Z",
+  "updatedAt": "2026-12-02T16:18:08.258Z",
   "events": {
     "2026-09-18": [
       {
@@ -839,6 +839,16 @@
         "id": "752200a9-f0f5-49b7-8842-3d1013633853",
         "school": "Graduación Policia",
         "time": "9 am",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Confirmado"
+      },
+      {
+        "id": "ce059051-bb9f-44fb-922c-4d6c7c777d46",
+        "school": "Mida",
+        "time": "8 am",
         "contact": "",
         "photographer": "",
         "place": "",
