@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T17:37:04.000Z",
+  "updatedAt": "2026-12-02T16:17:39.491Z",
   "events": {
     "2026-09-18": [
       {
@@ -1318,6 +1318,28 @@
         "place": "",
         "notes": "",
         "status": "Confirmado"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "id": "230f5ddb-5c72-4d56-9877-3070c54d56a5",
+        "school": "Colorada",
+        "time": "10 am",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Confirmado"
+      },
+      {
+        "id": "472fb648-8530-407a-ac7f-1f5cc2080158",
+        "school": "La mesa",
+        "time": "4 pm",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Pendiente"
       }
     ]
   }
