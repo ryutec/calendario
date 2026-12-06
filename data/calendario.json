@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T16:18:08.258Z",
+  "updatedAt": "2026-12-06T17:54:36.672Z",
   "events": {
     "2026-09-18": [
       {
@@ -1345,6 +1345,18 @@
         "id": "472fb648-8530-407a-ac7f-1f5cc2080158",
         "school": "La mesa",
         "time": "4 pm",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Pendiente"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "id": "82c783c7-9200-47df-a384-a202c818903f",
+        "school": "Comunión Forestal",
+        "time": "9 am",
         "contact": "",
         "photographer": "",
         "place": "",
