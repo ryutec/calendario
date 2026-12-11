@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T17:54:36.672Z",
+  "updatedAt": "2026-12-11T18:43:47.541Z",
   "events": {
     "2026-09-18": [
       {
@@ -1357,6 +1357,16 @@
         "id": "82c783c7-9200-47df-a384-a202c818903f",
         "school": "Comunión Forestal",
         "time": "9 am",
+        "contact": "",
+        "photographer": "",
+        "place": "",
+        "notes": "",
+        "status": "Pendiente"
+      },
+      {
+        "id": "27291637-642f-40b1-82ac-146fabea5f88",
+        "school": "Comunión cangrejal",
+        "time": "6.30 pm",
         "contact": "",
         "photographer": "",
         "place": "",
